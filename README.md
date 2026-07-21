@@ -4,6 +4,8 @@
 
 # JFood Customer Churn Analysis: Marketing Strategy Optimization
 
+[![Notebook quality](https://github.com/erstcl/customer-churn-analysis-dataton-2.0/actions/workflows/notebook-quality.yml/badge.svg)](https://github.com/erstcl/customer-churn-analysis-dataton-2.0/actions/workflows/notebook-quality.yml)
+
 **Hackathon**: Dataton 2.0 (Central University)  
 **Team**: aCUtone!  
 **Timeline**: July 2024  
@@ -72,8 +74,7 @@ The marketing campaigns were designed for single individuals and failed to addre
 
 ## Key Results
 
-**Overall Accuracy** | 83% marketing mismatch identified  
-**Posts analyzed** | 3,000+ customer records  
+**Customer records analyzed** | 3,000+
 **Outliers cleaned** | 8-11% of raw data  
 **Churn peak** | Weeks 26-27 (late June 2024)  
 
@@ -87,6 +88,9 @@ The marketing campaigns were designed for single individuals and failed to addre
 - Outdoor advertising: 2.3M RUB (family lifestyle imagery)
 - Targeting specialist: 85K RUB
 
+The budget allocation is a scenario recommendation from the case, not a measured
+post-launch uplift. No predictive classifier or accuracy metric is claimed.
+
 ---
 
 ## My Contribution
@@ -99,6 +103,21 @@ The marketing campaigns were designed for single individuals and failed to addre
 - **Visualization**: created age-income distributions, campaign effectiveness charts, churn timelines
 
 ---
+
+## Reproduce the analysis
+
+```bash
+git clone https://github.com/erstcl/customer-churn-analysis-dataton-2.0.git
+cd customer-churn-analysis-dataton-2.0
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+jupyter lab dataton.ipynb
+```
+
+Place the organizer-provided CSV files listed in the dataset section next to the
+notebook before executing it. The source data is not redistributed. CI validates
+the committed notebook and rejects saved Python errors.
 
 ## Technical Stack
 

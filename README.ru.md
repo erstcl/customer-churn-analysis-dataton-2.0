@@ -4,6 +4,8 @@
 
 # Анализ оттока клиентов JFood: Оптимизация маркетинговой стратегии
 
+[![Notebook quality](https://github.com/erstcl/customer-churn-analysis-dataton-2.0/actions/workflows/notebook-quality.yml/badge.svg)](https://github.com/erstcl/customer-churn-analysis-dataton-2.0/actions/workflows/notebook-quality.yml)
+
 **Хакатон**: Дататон 2.0 (Центральный университет)  
 **Команда**: aCUtone!  
 **Дата проведения**: Июль 2024  
@@ -72,8 +74,7 @@
 
 ## Ключевые результаты
 
-**Точность выявления проблемы** | 83% несоответствие маркетинга  
-**Проанализировано записей** | 3 000+ клиентов  
+**Проанализировано клиентов** | 3 000+
 **Очищено выбросов** | 8-11% сырых данных  
 **Пик оттока** | 26-27 недели (конец июня 2024)  
 
@@ -87,6 +88,9 @@
 - Наружная реклама: 2,3 млн руб. (имиджи семейного образа жизни)
 - Таргетолог: 85 тыс. руб.
 
+Распределение бюджета — сценарная рекомендация кейса, а не измеренный эффект после
+внедрения. В проекте нет predictive classifier, поэтому accuracy не заявляется.
+
 ---
 
 ## Мой вклад
@@ -99,6 +103,21 @@
 - **Визуализация**: создание графиков распределения возраст-доход, эффективности кампаний, таймлайнов оттока
 
 ---
+
+## Воспроизведение анализа
+
+```bash
+git clone https://github.com/erstcl/customer-churn-analysis-dataton-2.0.git
+cd customer-churn-analysis-dataton-2.0
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+jupyter lab dataton.ipynb
+```
+
+Перед выполнением нужно поместить выданные организаторами CSV из раздела о данных
+рядом с notebook. Исходные данные не распространяются. CI проверяет сохранённый
+notebook и не допускает Python error outputs.
 
 ## Технический стек
 
